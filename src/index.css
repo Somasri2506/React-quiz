@@ -1,0 +1,29 @@
+.signup{
+    text-align: center;
+    margin-top: 150px;
+    border: solid black;
+    width: 300px;
+    height: 350px;
+    margin-left: 450px;
+    border-radius: 30px;
+    box-shadow: 2px 2px 10px black;
+}
+.button{
+   border-radius: 20px;
+   padding: 15px;
+   margin-top: 8px;
+}
+.button:hover{
+    background-color: aquamarine;
+}
+.input{
+    padding: 10px;
+    border: solid black ;
+}
+.Result{
+    padding:20px;
+}
+.Disabled{
+    padding: 10px;
+   
+}
